@@ -2,7 +2,7 @@
 
 ## はじめに
 ここではひとつのソースコードを分解して解説しています。  
-ひとまとめにしたコードは[Source](#Source)に書いてあります。  
+ひとまとめにしたコードは[Source](#source)に書いてあります。  
 
 Menuの引数は沢山あって書ききれないので、一部のみ紹介とします。  
 その他は[参考資料1](http://effbot.org/tkinterbook/menu.htm#Tkinter.Menu.config-method "参考資料1")の**optionsを見てください。

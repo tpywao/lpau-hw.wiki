@@ -7,9 +7,9 @@
 Menuの引数は沢山あって書ききれないので、一部のみ紹介とします。  
 その他は[参考資料1](http://effbot.org/tkinterbook/menu.htm#Tkinter.Menu.config-method "参考資料1")の**optionsを見てください。
 
-また、tkinterのMenuには[Command](#command)(普通のメニュー), [Cascade](#cascade)(サブメニュー), [CheckButton](#checkbutton), [RadioButton](#radiobutton), [Separator](#separator)(区切り)の5種類がある。  
+また、tkinterのMenuには[Command](#command)(普通のメニュー), [Cascade](#cascade)(サブメニュー), [CheckButton](#checkbutton), [RadioButton](#radiobutton), [Separator](#separator)(区切り)の5種類があります。  
 それぞれ、[add_]を接頭辞にしたメソッドで作る(ex: add_command)。  
-[add_]のメソッドの引数は、ほとんどがMenuの引数と同じだが一部違う。  
+[add_]のメソッドの引数は、ほとんどがMenuの引数と同じだが一部違います。  
 こちらも一部のみ紹介とします。  
 その他は[参考資料1](http://effbot.org/tkinterbook/menu.htm#Tkinter.Menu.add-method "参考資料1")の**optionsを見てください。
 
